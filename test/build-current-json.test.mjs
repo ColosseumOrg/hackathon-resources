@@ -165,6 +165,6 @@ test('publishes Meteora as a sponsor and Stablecorp as a resource in every ecosy
   for (const track of payload.tracks) {
     assert.ok(!track.sponsors.some((sponsor) => sponsor.slug === 'stablecorp'));
     const links = resourceLinks(track);
-    assert.equal(links.filter((link) => link.url === 'https://mystablecorp.xyz').length, 1);
+    assert.equal(links.filter((link) => link.url === 'https://stablecorp.ai').length, 1);
   }
 });
